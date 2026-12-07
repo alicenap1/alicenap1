@@ -1,27 +1,22 @@
-## Hi there 👋
+# Hi, I'm Mert Ali Demirci
 
-I'm Mert Ali, a **Mechatronics Engineering** student at Yıldız Technical University (YTÜ) in Türkiye. ⚙️ As a second-year student, I have a deep curiosity for coding, mechanical design, and robotics. I believe in continuous self-improvement, and my life motto is simple: **"Better than Yesterday."**
+I'm a **Mechatronics Engineering student at Yıldız Technical University** in Türkiye. I'm interested in robotics, sensor systems, control, and signal processing.
 
-### 🔭 What I'm currently working on
-- Developing my skills in **C++** through continuous practice and project building.
-- Designing mechanical systems and creating CAD models using **SolidWorks**.
-- Contributing to the **Yıldız Rover** mechanical support team! 🚀
-- Designing and documenting mechatronics systems, such as a 2-axis robot arm project.
+## Projects
 
-### 🌱 What I'm currently learning
-- Advanced software architecture and algorithmic problem solving.
-- Expanding my language skills: working towards B2 English proficiency
-- Exploring the intersection of mechanics, electronics, and coding to build smart systems.
+### [EKG Filtre Danışmanı](https://github.com/alicenap1/ekg_filtre_danismani)
 
-### ⚡ Fun Facts & Interests
-- When I'm not debugging code or doing CAD designs, you can find me training in **gym and kickboxing** 🥊.
-- I have a keen interest in aviation history, military aircraft specifications, and analyzing financial markets.
+A local Python application for comparing ECG filters. It loads ECG recordings from CSV or TXT files and displays the raw and filtered waveforms alongside their power spectra. The repository includes setup instructions and a sample recording.
 
-### 🛠️ Tech Stack & Tools
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![SolidWorks](https://img.shields.io/badge/SolidWorks-E32227?style=for-the-badge&logo=Dassault%20Syst%C3%A8mes&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+### Other projects
 
-### 📫 How to reach me
-- **Email:** mertalidemirci8@gmail.com 
-- **LinkedIn:** Mert Ali Demirci www.linkedin.com/in/mert-ali-demirci-058646386
+- **Two-axis robot arm.** Mechanical design and documentation for a mechatronics project.
+- **[C++ Banking System](https://github.com/alicenap1/cpp-bank-system).** A terminal-based project for managing bank accounts in C++.
+
+## Tools
+
+**Python and C++** for programming · **MATLAB and Simulink** for modeling and simulation · **SolidWorks** for mechanical design · **Git** for version control
+
+## Contact
+
+[LinkedIn](https://www.linkedin.com/in/mert-ali-demirci-058646386) · [Email](mailto:mertalidemirci8@gmail.com)
